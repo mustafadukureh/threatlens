@@ -217,7 +217,7 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Static URL risk check (never fetches the URL).")
     p.add_argument("url")
     p.add_argument("--json", action="store_true", help="print JSON")
-    args = p.parse_args()
+    args =  p.parse_args()
     try:
         report = analyze_url(args.url)
     except ValueError as e:
